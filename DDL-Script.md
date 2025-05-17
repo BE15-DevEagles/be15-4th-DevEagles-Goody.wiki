@@ -1,5 +1,5 @@
 ## ddl_v1_20250516
-```
+```sql
 DROP TABLE IF EXISTS `team_member`;
 DROP TABLE IF EXISTS `user`;
 DROP TABLE IF EXISTS `team`;
