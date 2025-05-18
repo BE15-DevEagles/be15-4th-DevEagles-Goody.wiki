@@ -1,5 +1,5 @@
 ## ddl_v2_20250518
-```sql
+``` sql
 DROP TABLE IF EXISTS `team_member`;
 DROP TABLE IF EXISTS `user`;
 DROP TABLE IF EXISTS `team`;
@@ -106,4 +106,5 @@ CREATE TABLE `WORKLOG` (
     `user_id` BIGINT NOT NULL,
     PRIMARY KEY (`worklog_id`)
 );
+
 ```
