@@ -1,4 +1,4 @@
-## ddl_v2_20250518
+## ddl_v3_20250518
 ``` sql
 DROP TABLE IF EXISTS `team_member`;
 DROP TABLE IF EXISTS `user`;
@@ -51,10 +51,11 @@ CREATE TABLE `user_mood_history` (
     `mood_history_id` BIGINT NOT NULL AUTO_INCREMENT,
     `user_id` BIGINT NOT NULL,
     `mood_type` VARCHAR(10) NOT NULL,
-    `intensity` INT NOT NULL,
+    `intensity` FLOAT NOT NULL,
     `inquiry` VARCHAR(255) NOT NULL,
     `inquiry_id` VARCHAR(20) NOT NULL,
     `user_answer` VARCHAR(1048) NULL,
+    `emotion_analysis` VARCHAR(255) NULL,
     `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     `answered_at` TIMESTAMP NOT NULL,
     PRIMARY KEY (`mood_history_id`)
