@@ -1,4 +1,4 @@
-## ddl_v1_20250516
+## ddl_v2_20250518
 ```sql
 DROP TABLE IF EXISTS `team_member`;
 DROP TABLE IF EXISTS `user`;
