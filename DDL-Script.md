@@ -19,6 +19,7 @@ CREATE TABLE `user` (
     `created_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     `modified_at` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     `deleted_at` TIMESTAMP NULL,
+	`user_thumbnail_url` VARCHAR(255) NULL,
     PRIMARY KEY (`user_id`)
 );
 
